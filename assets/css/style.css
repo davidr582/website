@@ -203,21 +203,15 @@ h1, h2, h3 { line-height: 1.2; margin: 0 0 .5em; }
   gap: 1rem;
   margin-top: 2rem;
 }
-.hero-photo img,
-.photo-placeholder {
+.hero-photo img {
   aspect-ratio: 1;
   width: 100%;
+  height: auto;
   max-width: 320px;
   margin-inline: auto;
   border-radius: 50%;
   object-fit: cover;
-}
-.photo-placeholder {
-  display: grid;
-  place-items: center;
-  background: var(--bg-alt);
-  border: 2px dashed var(--border);
-  color: var(--text-muted);
+  box-shadow: 0 10px 30px rgb(0 0 0 / .12);
 }
 
 @media (max-width: 720px) {

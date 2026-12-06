@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>David Roppelt – Portfolio</title>
+  <meta name="description" content="Persönliche Bewerbungsseite von David Roppelt: Lebenslauf, Projekte und Dokumente.">
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Hauptnavigation">
+      <a class="nav-brand" href="#start">DR</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Menü öffnen">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#ueber-mich">Über mich</a></li>
+        <li><a href="#lebenslauf">Lebenslauf</a></li>
+        <li><a href="#projekte">Projekte</a></li>
+        <li><a href="#dokumente">Dokumente</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section id="start" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">Hallo, ich bin</p>
+          <h1>David Roppelt</h1>
+          <p class="lead">Master of Science Informatik &amp; Softwaretester – mit Erfahrung in automatisierten Tests, Python-Tooling und Automotive Security.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#kontakt">Kontakt aufnehmen</a>
+            <a class="btn btn-ghost" href="#lebenslauf">Lebenslauf ansehen</a>
+          </div>
+        </div>
+        <div class="hero-photo" aria-hidden="true">
+          <!-- Später ersetzen durch: <img src="assets/img/profil.jpg" alt="Porträt von David Roppelt"> -->
+          <div class="photo-placeholder">Foto</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Über mich -->
+    <section id="ueber-mich" class="section">
+      <div class="container">
+        <h2 class="section-title">Über mich</h2>
+        <div class="about-grid">
+          <p>Platzhalter für einen kurzen Text über dich: Wer bist du, was motiviert dich, wonach suchst du?</p>
+          <ul class="facts">
+            <li><strong>Standort</strong><span>Bamberg / Erlangen</span></li>
+            <li><strong>Schwerpunkte</strong><span>Thema A, Thema B</span></li>
+            <li><strong>Sprachen</strong><span>Deutsch, Englisch</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lebenslauf -->
+    <section id="lebenslauf" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Lebenslauf</h2>
+        <h3 class="cv-heading">Berufserfahrung</h3>
+        <div class="timeline">
+          <article class="timeline-item">
+            <span class="timeline-date">11/2022 – heute</span>
+            <h4>Softwaretester (Werkstudent)</h4>
+            <p class="timeline-org">e.solutions GmbH, Tennenlohe</p>
+            <ul>
+              <li>Manuelles und automatisiertes Testen im Hardware-in-the-Loop-Umfeld</li>
+              <li>Erstellung von Testfällen basierend auf Spezifikationen</li>
+              <li>Entwicklung von Python-Tools und Python Packaging (Windows/Linux)</li>
+              <li>Instandhaltung und Erweiterung des Testframeworks (Jenkins, Artifactory, Jira)</li>
+            </ul>
+          </article>
+        </div>
+
+        <h3 class="cv-heading">Ausbildung</h3>
+        <div class="timeline">
+          <article class="timeline-item">
+            <span class="timeline-date">10/2024 – 11/2026</span>
+            <h4>M.Sc. Informatik <span class="grade">Note 1,5</span></h4>
+            <p class="timeline-org">Friedrich-Alexander-Universität Erlangen-Nürnberg</p>
+            <ul>
+              <li><strong>Masterarbeit:</strong> The Road Ahead: Software Supply Chain Cyber Attacks in Modern Vehicles</li>
+              <li><strong>Masterprojekt:</strong> Automated Generation and Labeling of a Multimodal Automotive Software Defect Dataset</li>
+            </ul>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-date">10/2020 – 11/2024</span>
+            <h4>B.Sc. Informations- und Kommunikationstechnik <span class="grade">Note 2,5</span></h4>
+            <p class="timeline-org">Friedrich-Alexander-Universität Erlangen-Nürnberg</p>
+            <ul>
+              <li><strong>Bachelorarbeit:</strong> Investigation Practical Solutions to Dynamic Frequency Scaling Issues in Side-Channel Analysis</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="cv-columns">
+          <div>
+            <h3 class="cv-heading">Kenntnisse</h3>
+            <p class="skill-label">Programmiersprachen</p>
+            <ul class="tags">
+              <li>Python</li><li>Java</li><li>C++</li><li>TypeScript</li><li>JavaScript</li><li>Groovy</li>
+            </ul>
+            <p class="skill-label">Tools &amp; Methoden</p>
+            <ul class="tags">
+              <li>Jenkins</li><li>Jira</li><li>Artifactory</li><li>Docker</li><li>Git</li><li>Kanban</li><li>AI Models</li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="cv-heading">Sprachen</h3>
+            <ul class="facts">
+              <li><strong>Deutsch</strong><span>Muttersprache</span></li>
+              <li><strong>Englisch</strong><span>B2</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projekte -->
+    <section id="projekte" class="section">
+      <div class="container">
+        <h2 class="section-title">Projekte</h2>
+        <div class="card-grid">
+          <article class="card">
+            <h3>Projekt 1</h3>
+            <p>Kurzbeschreibung des Projekts.</p>
+            <ul class="tags"><li>Tech A</li><li>Tech B</li></ul>
+            <div class="card-links">
+              <a href="#">Live ansehen</a>
+              <a href="#">Quellcode</a>
+            </div>
+          </article>
+          <article class="card">
+            <h3>Projekt 2</h3>
+            <p>Kurzbeschreibung des Projekts.</p>
+            <ul class="tags"><li>Tech A</li></ul>
+            <div class="card-links">
+              <a href="#">Quellcode</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dokumente -->
+    <section id="dokumente" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Dokumente</h2>
+        <ul class="doc-list">
+          <li>
+            <span class="doc-name">Lebenslauf (PDF)</span>
+            <a class="btn btn-small" href="documents/" aria-disabled="true">Folgt</a>
+          </li>
+          <li>
+            <span class="doc-name">Zeugnisse (PDF)</span>
+            <a class="btn btn-small" href="documents/" aria-disabled="true">Folgt</a>
+          </li>
+          <li>
+            <span class="doc-name">Zertifikate (PDF)</span>
+            <a class="btn btn-small" href="documents/" aria-disabled="true">Folgt</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Kontakt -->
+    <section id="kontakt" class="section">
+      <div class="container contact">
+        <h2 class="section-title">Kontakt</h2>
+        <p>Ich freue mich über Ihre Nachricht.</p>
+        <p class="contact-details">
+          <a href="mailto:davidroppelt@gmail.com">davidroppelt@gmail.com</a>
+          <span aria-hidden="true">·</span>
+          <span>Bamberg / Erlangen</span>
+        </p>
+        <div class="contact-links">
+          <a class="btn btn-primary" href="mailto:davidroppelt@gmail.com">E-Mail schreiben</a>
+          <a class="btn btn-ghost" href="https://github.com/davidr582" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/david-roppelt-9199bb2b1/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> David Roppelt</p>
+      <a href="impressum.html">Impressum &amp; Datenschutz</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+# Private Dokumente (Zeugnisse, Original-Lebenslauf usw.) – niemals veröffentlichen
+private/
+
+# System-Dateien
+Thumbs.db
+desktop.ini
+.DS_Store

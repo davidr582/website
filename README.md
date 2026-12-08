@@ -6,7 +6,6 @@ Statische Website (HTML, CSS, JavaScript) ohne Build-Schritt, gedacht für GitHu
 
 ```
 index.html            Startseite mit allen Sektionen
-impressum.html        Impressum & Datenschutz
 assets/css/style.css  Styles (Farben über CSS-Variablen in :root)
 assets/js/main.js     Mobile Navigation, aktiver Menüpunkt
 assets/img/           Bilder (z. B. Profilfoto)

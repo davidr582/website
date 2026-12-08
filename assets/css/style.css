@@ -366,6 +366,12 @@ h1, h2, h3 { line-height: 1.2; margin: 0 0 .5em; }
   background: var(--bg);
 }
 .doc-name { font-weight: 500; }
+.doc-note { color: var(--text-muted); }
+.doc-links { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .5rem; }
+@media (max-width: 720px) {
+  .doc-list li { flex-direction: column; align-items: flex-start; }
+  .doc-links { justify-content: flex-start; }
+}
 
 /* Kontakt */
 .contact { text-align: center; }

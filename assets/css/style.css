@@ -368,6 +368,8 @@ h1, h2, h3 { line-height: 1.2; margin: 0 0 .5em; }
 .doc-name { font-weight: 500; }
 .doc-note { color: var(--text-muted); }
 .doc-links { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .5rem; }
+.doc-list li.doc-stacked { flex-direction: column; align-items: flex-start; }
+.doc-stacked .doc-links { justify-content: flex-start; }
 @media (max-width: 720px) {
   .doc-list li { flex-direction: column; align-items: flex-start; }
   .doc-links { justify-content: flex-start; }
